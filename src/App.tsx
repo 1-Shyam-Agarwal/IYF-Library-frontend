@@ -1,9 +1,4 @@
-import { useState } from 'react'
-
-
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
       <div className="flex flex-col items-center justify-center min-h-screen px-4 text-center bg-gradient-to-b from-yellow-50 via-amber-100 to-white dark:from-black dark:via-gray-900 dark:to-black font-sans">
